@@ -1,0 +1,28 @@
+{
+  "name": "laravel-inertia-organization",
+  "description": "Comprehensive development standards for Laravel + Inertia.js (React/TypeScript) projects using Backend/Frontend separation, Tailwind CSS, shadcn/ui components, multi-language translation system, and best-practice packages.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Your Name",
+    "email": "[email protected]"
+  },
+  "homepage": "https://github.com/uusa35/claude-laravel-inertia-instructions-plugin",
+  "repository": "https://github.com/uusa35/claude-laravel-inertia-instructions-plugin",
+  "license": "MIT",
+  "keywords": [
+    "laravel",
+    "inertia",
+    "react",
+    "typescript",
+    "tailwind",
+    "shadcn",
+    "fullstack",
+    "php",
+    "pest",
+    "spatie",
+    "translation"
+  ],
+  "commands": [
+    "./SKILL.md"
+  ]
+}

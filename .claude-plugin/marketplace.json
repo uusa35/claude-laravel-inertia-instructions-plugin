@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "laravel-inertia-marketplace",
+  "version": "1.0.0",
+  "description": "Professional Laravel + Inertia.js + React/TypeScript development standards and best practices",
+  "owner": {
+    "name": "Your Organization",
+    "email": "[email protected]"
+  },
+  "plugins": [
+    {
+      "name": "laravel-inertia-organization",
+      "source": "./laravel-inertia-plugin",
+      "description": "Comprehensive development standards for Laravel + Inertia.js (React/TypeScript) projects using Backend/Frontend separation, Tailwind CSS, shadcn/ui components, multi-language translation system, and best-practice packages (Intervention Image, Spatie Permissions, Pest).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Your Name"
+      },
+      "category": "development",
+      "keywords": ["laravel", "inertia", "react", "typescript", "tailwind", "shadcn", "fullstack", "php"]
+    }
+  ]
+}
